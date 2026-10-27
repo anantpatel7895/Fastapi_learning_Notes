@@ -1,0 +1,1 @@
+waht is garbage collection in python, why it is necessary, how it works

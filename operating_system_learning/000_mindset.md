@@ -1,0 +1,3 @@
+- do not learn very deeply
+- only learn the works of each componend (not how the work get done example how ssd store memory only remember ssd is used to store memory)
+- 

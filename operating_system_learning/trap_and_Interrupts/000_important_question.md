@@ -1,0 +1,2 @@
+## Q1: the OS does indeed need to be concerned as to whathappens if, during interrupt or trap handling, another interrupt occurs.This, in fact, is the exact topic of the entire second piece of this book, on
+concurrency;
